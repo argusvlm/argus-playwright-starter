@@ -1,0 +1,26 @@
+{
+  "name": "argus-playwright-starter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Drop-in Playwright examples for sub-pixel HTML5 Canvas and iframe visual grounding with Argus Spatial Vision API.",
+  "homepage": "https://argusvlm.com/integrations/playwright",
+  "keywords": [
+    "playwright",
+    "visual-grounding",
+    "spatial-vision",
+    "browser-automation",
+    "ai-agents",
+    "html5-canvas"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "example:drag": "node examples/spatial-drag.mjs",
+    "example:grid": "node examples/grid-select.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
